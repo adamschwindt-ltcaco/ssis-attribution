@@ -1,0 +1,18 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="PROD"
+  DTS:DTSID="{E3BD604B-20B3-451B-9896-E0AC99638843}"
+  DTS:CreationName="OLEDB">
+  <DTS:PropertyExpression
+    DTS:Name="InitialCatalog">@[$Project::pDB]</DTS:PropertyExpression>
+  <DTS:PropertyExpression
+    DTS:Name="ServerName">@[$Project::pServer]</DTS:PropertyExpression>
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=GDSQLLTC01;User ID=LTC_INTF_USER;Initial Catalog=DWHS_LTCACO_PP;Provider=SQLNCLI11.1;Auto Translate=False;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAASgOW8L8vgEmv2WwFaJoHBgAAAAACAAAAAAADZgAAwAAAABAAAAD/5Ut0wU1m90mgPkb4UrHPAAAAAASAAACgAAAAEAAAAA2Y6PBdZo7bOUS2FwJ2dAqAAAAAp0+t0+Ukxg1tGcuNccPCGrOXyKjYbjLVRhbDVF9iOmDqvR+K1tI4YvwFYNdi5VRn/RWv1oOnRIVgr+iQo7RtM2YPKosFrJfHa+rh7Rva6hD5qxKd9Rrk8ytnoDno6yDzplVGvzgfM208VH5qGcVPxeKcX265U89JE21ym4RHHgMUAAAA0oPnOX8Q6s1KCOKECm4/qF+xMSE=</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

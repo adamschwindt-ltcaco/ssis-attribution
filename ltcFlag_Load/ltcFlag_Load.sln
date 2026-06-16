@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1231
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "ltcFlag_Load", "ltcFlag_Load\ltcFlag_Load.dtproj", "{D6FF779D-91C4-4D19-89B9-2CC94382555D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6FF779D-91C4-4D19-89B9-2CC94382555D}.Development|Default.ActiveCfg = Development
+		{D6FF779D-91C4-4D19-89B9-2CC94382555D}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18FCB41F-7B81-46E8-A6A0-6D74349E2612}
+	EndGlobalSection
+EndGlobal
